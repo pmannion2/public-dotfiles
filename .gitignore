@@ -1,0 +1,50 @@
+# Hardware-specific configuration (should be generated per system)
+nixos/hardware-configuration.nix
+
+# OS-specific files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.viminfo
+
+# Personal/local configurations
+*.local
+*.personal
+.env
+.env.*
+
+# Backup files
+*.bak
+*.backup
+*.orig
+
+# Logs
+*.log
+
+# Temporary files
+.tmp/
+tmp/
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-*
+
+# Runtime files
+.nvimlog
+.tmux-session
+
+# Package manager files
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
